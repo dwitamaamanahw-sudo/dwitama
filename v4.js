@@ -88,7 +88,7 @@
     { n: "Makkah", t: "Kota suci tempat Masjidil Haram dan Ka'bah berada.", tags: ["Umrah & Haji", "Hotel", "Tiket"], svc: "umrah", c: ["#2c2312", "#0b0a08"] },
     { n: "Madinah", t: "Kota Masjid Nabawi, bagian penting dalam perjalanan ibadah.", tags: ["Umrah & Haji", "Hotel"], svc: "umrah", c: ["#13281e", "#08100c"] },
     { n: "Jeddah", t: "Kota di tepi Laut Merah, pintu udara utama menuju Makkah.", tags: ["Tiket", "Hotel"], svc: "tiket", c: ["#162634", "#080d12"] },
-    { n: "Bali", t: "Pulau Dewata untuk liburan keluarga, bulan madu, maupun perjalanan grup.", tags: ["Hotel", "Tiket", "Corporate Trip"], svc: "hotel", c: ["#2d1f14", "#0e0907"] },
+    { n: "Bali", t: "Nikmati pesona eksotis Pulau Dewata dengan panorama matahari terbenam yang memukau, ketenangan Ubud yang asri, serta keramahan tradisi lokal.", tags: ["Hotel", "Tiket", "Corporate Trip"], svc: "hotel", c: ["#2d1f14", "#0e0907"] },
     { n: "Singapura", t: "Kota-negara yang ringkas dan mudah dijelajah, cocok untuk liburan singkat maupun perjalanan dinas.", tags: ["Tiket", "Hotel", "Corporate Trip"], svc: "tiket", c: ["#251b2f", "#0b080e"] },
     { n: "Kuala Lumpur", t: "Ibu kota Malaysia, populer untuk liburan, belanja, dan perjalanan dinas.", tags: ["Tiket", "Hotel", "Corporate Trip"], svc: "tiket", c: ["#2e1a1a", "#0e0808"] }
   ];
