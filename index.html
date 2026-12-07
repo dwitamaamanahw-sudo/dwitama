@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta property="og:title" content="Dwitama Amanah Wisata">
+  <meta property="og:description" content="Tiket pesawat, hotel, Umrah &amp; Haji, dan corporate trip.">
+  <meta name="description" content="Dwitama Amanah Wisata — layanan tiket pesawat, reservasi hotel, paket Umrah dan Haji, serta perjalanan korporat.">
+  <title>Dwitama Amanah Wisata | Portofolio Perjalanan</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="effects.css">
+  <link rel="stylesheet" href="v4.css">
+</head>
+<body>
+  <div class="scroll-progress" id="progress" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <nav class="dots" id="dots" aria-label="Navigasi bagian"></nav>
+
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="Dwitama Amanah Wisata">
+      <img class="brand-logo" src="assets/logo-mark.png" alt="" width="61" height="44">
+      <span><strong>DWITAMA</strong><small>AMANAH WISATA</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#beranda" data-nav="beranda">Beranda</a>
+      <a href="#layanan" data-nav="layanan">Layanan</a>
+      <a href="#portofolio" data-nav="portofolio">Portofolio</a>
+      <a href="#tentang" data-nav="tentang">Tentang Kami</a>
+      <a class="nav-cta" href="#kontak" data-nav="kontak">Hubungi Kami</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <canvas class="hero-particles" id="heroParticles" aria-hidden="true"></canvas>
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> AMANAH · PROFESIONAL · BERKESAN</p>
+        <h1>Perjalanan terbaik,<br><em>bersama yang terpercaya.</em></h1>
+        <p class="hero-copy">Kami membantu merencanakan perjalanan Anda dengan layanan perjalanan yang praktis, nyaman, dan terpercaya.</p>
+        <p class="hero-rotator">Layanan kami: <b id="rotWord">Tiket Pesawat</b></p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#kontak">Konsultasi Sekarang <span>↗</span></a>
+          <a class="button button-outline" href="#portofolio">Lihat Portofolio</a>
+        </div>
+        <div class="hero-trust"><span>✦</span> Melangkah Lebih Dekat Menuju Baitullah</div>
+        <a class="scroll-cue" href="#layanan" aria-label="Gulir ke layanan"><i></i> Gulir</a>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi perjalanan">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"><span class="art-plane">&#x2708;&#xFE0E;</span></div>
+        <div class="kaaba"><div class="kaaba-top"></div><div class="kaaba-band"></div><div class="kaaba-door"></div></div>
+        <div class="art-caption">YOUR JOURNEY<br><b>STARTS HERE</b></div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>TIKET PESAWAT</span><span>RESERVASI HOTEL</span><span>UMRAH &amp; HAJI</span><span>CORPORATE TRIP</span><span>AMANAH</span><span>PROFESIONAL</span><span>BERKESAN</span><span>TIKET PESAWAT</span><span>RESERVASI HOTEL</span><span>UMRAH &amp; HAJI</span><span>CORPORATE TRIP</span><span>AMANAH</span><span>PROFESIONAL</span><span>BERKESAN</span></div></div>
+
+    <section class="stats-strip">
+      <div><strong>4</strong><span>Solusi Perjalanan</span></div>
+      <div><strong>1</strong><span>Komitmen: Amanah</span></div>
+      <div><strong>∞</strong><span>Kenangan Berharga</span></div>
+    </section>
+
+    <section class="section services" id="layanan">
+      <div class="section-heading">
+        <p class="eyebrow">LAYANAN KAMI</p>
+        <h2>Semua kebutuhan perjalanan<br><em>dalam satu layanan.</em></h2>
+        <p>Solusi perjalanan untuk kebutuhan pribadi, keluarga, maupun perusahaan.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card" data-svc="tiket"><div class="service-icon">&#x2708;&#xFE0E;</div><h3>Tiket Pesawat</h3><p>Pemesanan tiket penerbangan domestik dan internasional.</p><button class="service-ask" type="button" data-service="tiket">Tanya layanan ini ↗</button></article>
+        <article class="service-card" data-svc="hotel"><div class="service-icon">▤</div><h3>Reservasi Hotel</h3><p>Pilihan akomodasi dalam dan luar negeri sesuai kebutuhan.</p><button class="service-ask" type="button" data-service="hotel">Tanya layanan ini ↗</button></article>
+        <article class="service-card" data-svc="umrah"><div class="service-icon">☾</div><h3>Paket Umrah &amp; Haji</h3><p>Perjalanan ibadah bersama mitra dan penyelenggara terpercaya.</p><button class="service-ask" type="button" data-service="umrah">Tanya layanan ini ↗</button></article>
+        <article class="service-card" data-svc="corporate"><div class="service-icon">♙</div><h3>Corporate Trip</h3><p>Perjalanan insentif, perjalanan dinas, dan kebutuhan grup.</p><button class="service-ask" type="button" data-service="corporate">Tanya layanan ini ↗</button></article>
+      </div>
+
+      <div class="svc-detail" id="svcDetail" aria-live="polite">
+        <div class="svc-detail-body">
+          <p class="eyebrow" id="sdEyebrow"></p>
+          <h3 id="sdTitle"></h3>
+          <p id="sdLead"></p>
+          <ul id="sdList"></ul>
+        </div>
+        <div class="svc-detail-side">
+          <p class="svc-tabs-label">Pilih layanan</p>
+          <div class="svc-tabs" id="svcTabs" role="tablist"></div>
+          <button class="button button-gold" id="sdCta" type="button">Konsultasikan layanan ini <span>↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dest-section" id="destinasi">
+      <div class="section-heading">
+        <p class="eyebrow">DESTINASI POPULER</p>
+        <h2>Ke mana <em>langkah Anda berikutnya?</em></h2>
+        <p>Arahkan kursor atau ketuk sebuah kota, lalu langsung rencanakan perjalanannya.</p>
+      </div>
+      <div class="dest-row" id="destRow" role="list"></div>
+    </section>
+
+    <section class="section portfolio-section" id="portofolio">
+      <div class="portfolio-top">
+        <div class="section-heading">
+          <p class="eyebrow">JEJAK PERJALANAN</p>
+          <h2>Portofolio <em>pelanggan.</em></h2>
+          <p>Dokumentasi layanan dan perjalanan yang telah dipercayakan kepada Dwitama.</p>
+        </div>
+        <div class="admin-actions admin-only">
+          <button class="button button-gold" id="openAdmin" type="button">＋ Tambah Portofolio</button>
+          <button class="button button-outline" id="exportBtn" type="button">Unduh cadangan</button>
+          <button class="button button-outline" id="importBtn" type="button">Pulihkan cadangan</button>
+          <input type="file" id="importFile" accept="application/json,.json" hidden>
+        </div>
+      </div>
+
+      <p class="storage-status admin-only" id="storageStatus" role="status">Memeriksa penyimpanan…</p>
+
+      <div class="toolbar">
+        <div class="filter-row" id="filters">
+          <button class="filter active" data-filter="Semua">Semua <i class="count"></i></button>
+          <button class="filter" data-filter="Tiket Pesawat">Tiket Pesawat <i class="count"></i></button>
+          <button class="filter" data-filter="Hotel">Hotel <i class="count"></i></button>
+          <button class="filter" data-filter="Umrah & Haji">Umrah &amp; Haji <i class="count"></i></button>
+          <button class="filter" data-filter="Corporate Trip">Corporate Trip <i class="count"></i></button>
+        </div>
+        <div class="tool-right"><label class="sort"><span class="visually-hidden">Urutkan</span><select id="sortSelect"><option value="new">Terbaru</option><option value="old">Terlama</option><option value="az">Judul A–Z</option></select></label><label class="search"><span class="visually-hidden">Cari portofolio</span><input type="search" id="searchInput" placeholder="Cari judul atau pelanggan" autocomplete="off"></label></div>
+      </div>
+
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+      <div class="portfolio-grid" id="portfolioGrid" aria-live="polite"></div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <div class="empty-icon">✧</div>
+        <h3></h3>
+        <p></p>
+        <button class="text-button admin-only" id="emptyAdd" type="button">Tambahkan portofolio pertama →</button>
+      </div>
+
+      <p class="privacy-note">Pastikan Anda memiliki izin pelanggan sebelum menampilkan foto, nama, atau detail perjalanan mereka.</p>
+    </section>
+
+    <section class="section process-section" id="alur">
+      <div class="section-heading">
+        <p class="eyebrow">ALUR LAYANAN</p>
+        <h2>Empat langkah <em>menuju perjalanan Anda.</em></h2>
+        <p>Klik sebuah langkah untuk melihat penjelasannya.</p>
+      </div>
+      <div class="steps" id="steps">
+        <div class="steps-line"><i id="stepsFill"></i></div>
+        <ol class="steps-list" id="stepsList"></ol>
+        <div class="steps-panel" id="stepsPanel" aria-live="polite"><b id="spTitle"></b><p id="spText"></p></div>
+      </div>
+    </section>
+
+    <section class="about-section" id="tentang">
+      <div class="about-logo"><img src="assets/logo-mark.png" alt="Logo Dwitama Amanah Wisata" width="300" height="215" loading="lazy"><strong>DWITAMA</strong><small>AMANAH WISATA</small></div>
+      <div>
+        <p class="eyebrow">TENTANG DWITAMA</p>
+        <h2>Kepercayaan adalah<br><em>awal setiap perjalanan.</em></h2>
+        <p>Dwitama Amanah Wisata hadir untuk membantu kebutuhan perjalanan Anda. Kami mengutamakan pelayanan yang amanah, profesional, dan berkesan dalam setiap proses.</p>
+        <a class="text-button" href="#kontak">Kenali layanan kami →</a>
+      </div>
+    </section>
+
+    <section class="contact-section" id="kontak">
+      <div class="contact-main">
+        <p class="eyebrow">MULAI RENCANAKAN PERJALANAN</p>
+        <h2>Ada rencana perjalanan<br><em>yang ingin diwujudkan?</em></h2>
+        <p class="contact-lead">Isi ringkasan rencana Anda, lalu kirim langsung ke tim kami lewat WhatsApp.</p>
+
+        <form class="planner" id="plannerForm" autocomplete="off">
+          <div class="planner-row">
+            <label>Layanan
+              <select id="plService">
+                <option value="tiket">Tiket Pesawat</option>
+                <option value="hotel">Reservasi Hotel</option>
+                <option value="umrah">Paket Umrah &amp; Haji</option>
+                <option value="corporate">Corporate Trip</option>
+              </select>
+            </label>
+            <label>Jumlah orang
+              <div class="stepper">
+                <button type="button" id="plMinus" aria-label="Kurangi jumlah orang">−</button>
+                <input id="plPax" type="number" min="1" max="99" value="1" inputmode="numeric">
+                <button type="button" id="plPlus" aria-label="Tambah jumlah orang">+</button>
+              </div>
+            </label>
+          </div>
+          <div class="planner-row">
+            <label>Tujuan / kota <input id="plDest" maxlength="60" placeholder="Contoh: Jeddah, Bali, Madinah"></label>
+            <label>Tanggal berangkat <input id="plDate" type="date"></label>
+          </div>
+          <div class="chips" id="destChips" aria-label="Saran tujuan"><small>Tujuan populer:</small><button type="button" data-v="Makkah">Makkah</button><button type="button" data-v="Madinah">Madinah</button><button type="button" data-v="Jeddah">Jeddah</button><button type="button" data-v="Bali">Bali</button><button type="button" data-v="Singapura">Singapura</button><button type="button" data-v="Kuala Lumpur">Kuala Lumpur</button></div>
+          <div class="chips" id="dateChips" aria-label="Saran waktu"><small>Berangkat:</small><button type="button" data-days="7">1 minggu lagi</button><button type="button" data-days="30">1 bulan lagi</button><button type="button" data-days="90">3 bulan lagi</button></div>
+          <label>Catatan (opsional) <input id="plNote" maxlength="120" placeholder="Contoh: butuh bagasi tambahan"></label>
+        </form>
+
+        <div class="bubble-wrap">
+          <p class="bubble-label">Pesan yang akan terkirim</p>
+          <div class="bubble" id="plPreview"></div>
+          <a class="button button-gold planner-send" id="plSend" href="#" target="_blank" rel="noopener">Kirim lewat WhatsApp <span>↗</span></a>
+          <button class="button button-outline planner-copy" id="plCopy" type="button">Salin pesan</button>
+          <p class="send-to" id="plSendTo"></p>
+        </div>
+      </div>
+
+      <div class="contact-list">
+        <a href="https://wa.me/6285716733109" target="_blank" rel="noopener"><span>WhatsApp · Hotline</span><b>0857 1673 3109 ↗</b></a>
+        <a href="https://wa.me/6282361207102" target="_blank" rel="noopener"><span>WhatsApp · Tiket</span><b>0823 6120 7102 ↗</b></a>
+        <a href="https://wa.me/6282361207100" target="_blank" rel="noopener"><span>WhatsApp · Hotel</span><b>0823 6120 7100 ↗</b></a>
+        <a href="https://www.instagram.com/dwitamamanahwisata/" target="_blank" rel="noopener"><span>Instagram</span><b>@dwitamamanahwisata ↗</b></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#beranda"><img class="brand-logo" src="assets/logo-mark.png" alt="" width="61" height="44"><span><strong>DWITAMA</strong><small>AMANAH WISATA</small></span></a>
+    <p>© <span id="year"></span> Dwitama Amanah Wisata. Amanah · Profesional · Berkesan</p>
+    <span class="footer-links"><a href="https://www.instagram.com/dwitamamanahwisata/" target="_blank" rel="noopener">Instagram</a><button class="admin-toggle" id="adminToggle" type="button">Kelola galeri</button><a href="#beranda">Kembali ke atas ↑</a></span>
+  </footer>
+
+  <a class="ig-float" href="https://www.instagram.com/dwitamamanahwisata/" target="_blank" rel="noopener" aria-label="Instagram @dwitamamanahwisata"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+  <a class="wa-float" id="waFloat" href="https://wa.me/6285716733109?text=Halo%20Dwitama%20Amanah%20Wisata%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener" aria-label="Chat WhatsApp Hotline">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9.5L5 22v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/></svg>
+  </a>
+
+  <dialog class="admin-modal" id="adminModal" aria-labelledby="modalTitle">
+    <div class="dialog-inner">
+      <button class="modal-close" id="closeAdmin" type="button" aria-label="Tutup">×</button>
+      <p class="eyebrow">KELOLA GALERI</p>
+      <h2 id="modalTitle">Tambah portofolio</h2>
+      <p class="modal-intro">Masukkan dokumentasi pesanan yang sudah selesai dan telah mendapat izin untuk dipublikasikan.</p>
+      <form id="portfolioForm">
+        <label>Judul proyek <input name="title" required maxlength="70" placeholder="Contoh: Perjalanan Umrah Keluarga"></label>
+        <div class="form-row">
+          <label>Kategori
+            <select name="category" required>
+              <option value="Tiket Pesawat">Tiket Pesawat</option><option value="Hotel">Hotel</option><option value="Umrah & Haji">Umrah &amp; Haji</option><option value="Corporate Trip">Corporate Trip</option>
+            </select>
+          </label>
+          <label>Tanggal selesai <input name="date" type="date"></label>
+        </div>
+        <label>Nama pelanggan (opsional) <input name="client" maxlength="50" placeholder="Contoh: Keluarga Bapak Andi"></label>
+        <label>Deskripsi singkat <textarea name="description" rows="3" maxlength="220" placeholder="Ceritakan layanan yang diberikan..."></textarea></label>
+
+        <div class="field-label">Foto dokumentasi</div>
+        <label class="dropzone" id="dropzone">
+          <input class="visually-hidden" id="photoInput" type="file" accept="image/*">
+          <img class="drop-preview" id="dropPreview" alt="Pratinjau foto" hidden>
+          <span class="drop-text" id="dropText"><b>Pilih foto</b> atau seret ke sini<small>JPG, PNG, atau WebP. Foto otomatis diperkecil agar hemat penyimpanan.</small></span>
+        </label>
+        <p class="photo-info" id="photoInfo" role="status"></p>
+
+        <label class="consent"><input type="checkbox" name="consent" required> Saya telah memperoleh izin pelanggan untuk menampilkan foto dan informasi yang dicantumkan.</label>
+        <p class="form-error" id="formError" role="alert"></p>
+        <button class="button button-gold submit-button" id="submitBtn" type="submit">Simpan ke Portofolio <span>↗</span></button>
+      </form>
+      <p class="storage-warning">Data tersimpan di browser perangkat ini dan tetap ada setelah situs ditutup. Untuk memakainya di perangkat lain, gunakan “Unduh cadangan”.</p>
+    </div>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Detail portofolio">
+    <div class="lb-inner">
+      <button class="modal-close" id="lbClose" type="button" aria-label="Tutup">×</button>
+      <div class="lb-stage">
+        <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Sebelumnya">‹</button>
+        <img id="lbImg" alt="">
+        <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Berikutnya">›</button>
+      </div>
+      <div class="lb-caption">
+        <div class="portfolio-meta"><span id="lbCat"></span><span id="lbDate"></span></div>
+        <h3 id="lbTitle"></h3>
+        <p id="lbClient"></p>
+        <p id="lbDesc"></p>
+        <button class="button button-outline lb-ask" id="lbAsk" type="button">Tanya layanan serupa ↗</button>
+        <p class="lb-count" id="lbCount"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Kembali ke atas"><span>↑</span></button>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script src="app.js"></script>
+  <script src="effects.js"></script>
+  <script src="v4.js"></script>
+</body>
+</html>
